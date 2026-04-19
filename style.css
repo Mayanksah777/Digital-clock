@@ -1,0 +1,21 @@
+#cool{
+    color: red;
+    margin-left: 10px
+}
+
+.first{
+    color: green;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    margin-left:30px;
+    margin-right:40px;
+    padding-top: 20px;
+    padding-left:50px;
+    display: flex; /*center div*/
+    justify-content: center;/*horizontal*/
+    align-items:center;/*vertical*/
+    height:100vh;/*full screen height*/
+
+    margin: 20px;
+
+}
